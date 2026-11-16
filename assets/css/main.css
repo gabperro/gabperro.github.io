@@ -3320,8 +3320,7 @@ input[type="button"]:disabled,
 
   #titleBar {
     backface-visibility: hidden;
-    background: #ffffff;
-    color: #111111;
+    background: var(--bleu_abyss);    color: #111111;
     display: block;
     height: 44px;
     left: 0;
@@ -3334,7 +3333,7 @@ input[type="button"]:disabled,
   }
 
   #titleBar .title {
-    color: #111111;
+    color: var(--bleu_abyss);
     display: block;
     font-family: "IBM Plex Sans", sans-serif;
     font-weight: 700;
