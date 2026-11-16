@@ -161,7 +161,15 @@ textarea {
   -ms-appearance: none;
   appearance: none;
 }
-
+/* Root */
+:root {
+  /*palette*/
+  --bleu_abyss: #14214d
+  --ardoise: #4a607a
+  --ocre: #bc5d2e
+  --sable: #e5dec9
+  --blanc: #f9f8f6
+}
 /* Basic */
 
 html {
