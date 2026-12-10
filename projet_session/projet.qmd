@@ -20,17 +20,14 @@ abstract: |
   porttitor. Praesent in sapien. Lorem ipsum dolor sit amet, consectetuer 
   adipiscing elit. This is the abstract.
 format:
-  simple-article-pdf:
-    keep-tex: true
-    indent: false
-    classoption: 
-     - 9pt
-     - lucida
-     - twocolumn
-     - twoside
-  simple-article-html: default
+  simple-article-html:
+    toc: true
+    number-sections: true
+    code-fold: true
+    embed-resources: true
 reference-section-title: Références
 bibliography: references.bib
+lang: fr
 ---
 
 # Introduction {#sec-intro}
