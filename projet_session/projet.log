@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (MiKTeX 25.12) (format=lualatex 2026.11.28)  10 DEC 2026 13:48
+This is LuaHBTeX, Version 1.24.0 (MiKTeX 25.12) (format=lualatex 2026.11.28)  10 DEC 2026 19:07
  restricted system commands enabled.
 **projet.tex
 (./projet.tex
@@ -44,8 +44,8 @@ Document Class: simple-article 2022/10/15 Simple Article LaTeX Class v2.3
 
 (C:/Users/gabri/AppData/Local/Programs/MiKTeX/tex/latex/extsizes/extarticle.cls
 Document Class: extarticle 1996/10/08 v1.0 Non Standard LaTeX document class
-(C:/Users/gabri/AppData/Local/Programs/MiKTeX/tex/latex/extsizes/size9.clo
-File: size9.clo 1999/11/11 v1.4a NON-Standard LaTeX file (size option)
+(C:/Users/gabri/AppData/Local/Programs/MiKTeX/tex/latex/base/size10.clo
+File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 luaotfload | db : Font names database loaded from C:/Users/gabri/AppData/Local/M
 iKTeX/luatex-cache/generic/names/luaotfload-names.luc.gz) (C:/Users/gabri/AppDa
 ta/Local/Programs/MiKTeX/tex/latex/base/exscale.sty
@@ -494,11 +494,11 @@ th LuaLaTeX)
 th-table.tex)))
 luaotfload | cache : Lookup cache loaded from C:/Users/gabri/AppData/Local/MiKTe
 X/luatex-cache/generic/names/luaotfload-lookup-cache.luc.
-luaotfload | db : Reload initiated (formats: otf,ttf,ttc); reason: Font "LucidaB
-rightOT" not found.
+luaotfload | db : Reload initiated (formats: otf,ttf,ttc); reason: Font "TeX Gyr
+e Pagella" not found.
 
 ! Package fontspec Error: 
-(fontspec)                The font "LucidaBrightOT" cannot be found; this
+(fontspec)                The font "TeX Gyre Pagella" cannot be found; this
 (fontspec)                may be but usually is not a fontspec bug. Either
 (fontspec)                there is a typo in the font name/file, the font is
 (fontspec)                not installed (correctly), or there is a bug in
@@ -508,17 +508,17 @@ rightOT" not found.
 For immediate help type H <return>.
  ...                                              
                                                   
-l.85       \setmathfont
-                     {LucidaBrightMathOT}
+l.88       \setmathfont
+                     {TeX Gyre Pagella Math}
 
 Here is how much of LuaTeX's memory you used:
- 8306 strings out of 476081
+ 8318 strings out of 476081
  100000,794899 words of node,token memory allocated
  429 words of node memory still in use:
    3 hlist, 1 rule, 1 dir, 3 kern, 1 glyph, 4 attribute, 55 glue_spec, 4 attribu
 te_list, 3 if_stack, 1 write nodes
    avail lists: 2:11,3:2,4:1,5:1,7:2,9:2
- 30714 multiletter control sequences out of 65536+600000
+ 30726 multiletter control sequences out of 65536+600000
  16 fonts using 855439 bytes
  88i,0n,91p,317b,128s stack positions out of 10000i,1000n,20000p,200000b,200000s
 !  ==> Fatal error occurred, no output PDF file produced!

@@ -26,16 +26,12 @@ format:
     code-fold: true
     embed-resources: true
 reference-section-title: Références
-bibliography: references.bib
+bibliography: references_attaques.bib
 lang: fr
 ---
 
 # Introduction {#sec-intro}
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Etiam lobortis facilisis sem. Nullam nec mi et neque pharetra sollicitudin. Praesent imperdiet mi nec ante. Donec ullamcorper, felis non sodales commodo, lectus velit ultrices augue, a dignissim nibh lectus placerat pede. Vivamus nunc nunc, molestie ut, ultricies vel, semper in, velit. Ut porttitor. Praesent in sapien. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Duis fringilla tristique neque. Sed interdum libero ut metus. Pellentesque placerat. Nam rutrum augue a leo. Morbi sed elit sit amet ante lobortis sollicitudin. Praesent blandit blandit mauris. Praesent lectus tellus, aliquet aliquam, luctus a, egestas a, turpis. Mauris lacinia lorem sit amet ipsum. Nunc quis urna dictum turpis accumsan semper.
-
-Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Etiam lobortis facilisis sem. Nullam nec mi et neque pharetra sollicitudin. Praesent imperdiet mi nec ante. Donec ullamcorper, felis non sodales commodo, lectus velit ultrices augue, a dignissim nibh lectus placerat pede. Vivamus nunc nunc, mo- lestie ut, ultricies vel, semper in, velit. Ut porttitor. Praesent in sapien. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Duis fringilla tristique neque. Sed interdum libero ut metus. Pellentesque placerat. Nam rutrum augue a leo. Morbi sed elit sit amet ante lobortis sollicitudin. Praesent blandit blandit mauris. Praesent lectus tellus, aliquet aliquam, luctus a, egestas a, turpis. Mauris lacinia lorem sit amet ipsum. Nunc quis urna dictum turpis accumsan semper.
-
+Il y a un peu plus de quarante ans est survenu le pire attentat terroriste de l'histoire du Canada. Le 23 juin 1985, une bombe détone dans le vol Air India 182 au départ de Toronto vers New Delhi, tuant les 329 passagers à bord, dont 280 sont des citoyens canadiens [@failler09]. Pourtant, un 
 # Methods {#sec-methods}
 
 Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Etiam lobortis facilisis sem. Nullam nec mi et neque pharetra sollicitudin. Praesent imperdiet mi nec ante. Donec ullamcorper, felis non sodales commodo, lectus velit ultrices augue, a dignissim nibh lectus placerat pede. Vivamus nunc nunc, mo- lestie ut, ultricies vel, semper in, velit. Ut porttitor. Praesent in sapien. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Duis fringilla tristique neque. Sed interdum libero ut metus. Pellentesque placerat. Nam rutrum augue a leo. Morbi sed elit sit amet ante lobortis sollicitudin. Praesent blandit blandit mauris. Praesent lectus tellus, aliquet aliquam, luctus a, egestas a, turpis. Mauris lacinia lorem sit amet ipsum. Nunc quis urna dictum turpis accumsan semper.
@@ -51,7 +47,20 @@ Maecenas sed ultricies felis. Sed imperdiet dictum arcu a egestas.
 -   Pellentesque bibendum pretium aliquet
 
 ```{r}
-kableExtra::kbl(head(mtcars), caption = "Cars", label = "tbl-cars", booktabs = TRUE, table.env = 'table*')
+#| label: tbl-evenements
+#| tbl-cap: "Tueries de masse au Canada (2017-2026)"
+#| echo: false
+#| message: false
+#| warning: false
+
+library(readr)
+library(dplyr)
+library(knitr)
+
+read_csv("data/evenements.csv", show_col_types = FALSE) |> 
+  select(Date = date, 'Cas' = nom, Lieu = lieu, Morts = morts) |> 
+  arrange(Date) |>
+  kable()
 ```
 
 
