@@ -34,6 +34,20 @@ lang: fr
 Le 23 juin 1985, une bombe détonne à bord du vol Air India 182 au départ de Toronto vers New Delhi. Tous les 329 passagers, dont 280 sont des citoyens Canadiens, y perdent la vie [@failler09]. Il faudra attendre une vingtaine d'année pour voir les premières commémorations, et encore aujourd'hui, cet attentat, de loin le plus violent dans l'histoire du pays, ne semble pas avoir marqué les esprits [@failler09; @korzinski25]. Dans le même ordre d'idée, l'attention accordée par les médias à la tuerie au couteau qui avait fait 11 morts et 17 blessés à James Smith Cree Nation en Saskatchewan lors du mois de septembre 2022 avait rapidement laissé place à la mort de la Reine d'Angleterre [@robinson22, @rcmp24]. À l'inverse, d'autres tueries, particulièrement celles auxquelles ont été associées des motifs politiques ou haineux, comme la tuerie de la Mosquée de Québec ou encore l'attaque au camion-bélier de Toronto en 2018 ont marqués pendant plusieurs semaines les débats et l'actualité. Il semblerait donc que le nombre de mort n'explique pas l'attention reçue par ces tragédies. Dans le présent travail, je me pose donc la question : Est-ce que la motivation politique explique l'attention médiatique reçue par une tuerie de masse? 
 
 # Théorie {#sec-theory}
+Considérons d'abord la théorie des crimes signaux (*signal crimes theory*) de Martin Innes [-@innesSignalCrimesSocial2014]. Ancrée dans une logique de l'action communicative, cette théorie stipule que les individus interprétent certains évènements comme des signaux d'avertissement à propos du niveau de risque auquel ils sont exposés [@innes04]
+
+Le point de départ de ma théorie est l'idée des crimes signaux. Un crime signal est un crime qui a pour effet de changer la perception de la sécurité des individus [@innesSignalCrimesSocial2014]. 
+
+
+La littérature sur l'attention accordée par les médias aux violences s'entend généralement pour affirmer que celle-ci reçoit une attention disproportionnée dans les médias [@schildkraut_etal18 ; @silva_capellan19]. La littérature, qui porte généralement sur les États-Unis, identifie les facteurs suivants, qui expliquent l'attention médiatique par rapport aux meurtres de masse (@tbl-facteurs) :
+
+| Facteur | Effet attendu sur l'attention | Sources |
+|---------|-------------------------------|---------|
+| Nombre de victimes | Un haut taux de décès prédit une plus grande attention médiatique | @schildkraut_etal18; @silva_capellan19; @fox_etal21|
+| Lieu de l'attaque | Les bâtiments gouvernementaux, les écoles et les lieux de cultes reçoivent plus d'attention | @silva_capellan19 |
+| Caractéristiques des victimes | Lorsque les victimes sont des femmes, des enfants, de la majorité blanche, le crime reçoit plus d'attention | @fox_etal21 ; @watson22 |
+
+: Facteurs expliquant l'attention médiatique accordée aux tueries de masse {#tbl-facteurs}
 
 # Methods {#sec-methods}
 

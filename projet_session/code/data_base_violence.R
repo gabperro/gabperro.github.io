@@ -132,6 +132,8 @@ noms <- tribble(
 
 evenements_post2017 <- evenements_post2017 |>
   rows_update(noms, by = "lieu")
+## Ajouter motif et nb article 
+
 ### Verifier
 nrow(evenements_post2017)
 View(evenements_post2017)
