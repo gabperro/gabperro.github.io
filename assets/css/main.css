@@ -4027,3 +4027,62 @@ cv.button {
 .cv-button:hover{
   background-color: #666666;
 }
+
+
+.projets-grille {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
+  margin-top: 1.5rem;
+}
+
+@media screen and (max-width: 736px) {
+  .projets-grille {
+    grid-template-columns: 1fr;
+  }
+}
+
+a.projet-carte {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #d8d8d8;
+  border-bottom: 1px solid #d8d8d8;
+  border-radius: 6px;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+}
+
+.projet-carte img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: left center;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.projet-carte img.haut {
+  object-position: center top;
+}
+
+.projet-carte .projet-texte {
+  padding: 1rem 1.1rem 1.2rem;
+}
+
+.projet-carte .projet-type {
+  display: block;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #777777;
+  margin-bottom: 0.4rem;
+}
+
+.projet-carte .projet-titre {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.45;
+}

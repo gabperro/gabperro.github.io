@@ -1,0 +1,272 @@
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+%	The MIT License (MIT)
+%
+%	Copyright (c) 2015 Jan Küster
+%
+%	Permission is hereby granted, free of charge, to any person obtaining a copy
+%	of this software and associated documentation files (the "Software"), to deal
+%	in the Software without restriction, including without limitation the rights
+%	to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+%	copies of the Software, and to permit persons to whom the Software is
+%	furnished to do so, subject to the following conditions:
+%	
+%	THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+%	IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+%	FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+%	AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+%	LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+%	OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+%	THE SOFTWARE.
+%	
+%
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+
+
+%============================================================================%
+%
+%	DOCUMENT DEFINITION
+%
+%============================================================================%
+\documentclass[10pt,A4]{article}	
+
+
+%----------------------------------------------------------------------------------------
+%	ENCODING
+%----------------------------------------------------------------------------------------
+\usepackage[utf8]{inputenc}		
+
+%----------------------------------------------------------------------------------------
+%	LOGIC
+%----------------------------------------------------------------------------------------
+\usepackage{xifthen}
+
+%----------------------------------------------------------------------------------------
+%	FONT
+%----------------------------------------------------------------------------------------
+
+% some tex-live fonts - choose your own
+\usepackage{raleway}
+
+% set font default
+\renewcommand*\familydefault{\sfdefault} 	
+\usepackage[T1]{fontenc}
+
+% more font size definitions
+\usepackage{moresize}		
+
+
+%----------------------------------------------------------------------------------------
+%	PAGE LAYOUT  DEFINITIONS
+%----------------------------------------------------------------------------------------
+\usepackage[a4paper]{geometry}		
+\geometry{top=1.25cm, bottom=-.1cm, left=1.5cm, right=1.5cm} 	
+
+\usepackage{fancyhdr}				
+\pagestyle{fancy}
+\usepackage[colorlinks, allcolors=sectcol]{hyperref}
+%less space between header and content
+\setlength{\headheight}{-5pt}		
+
+\setlength{\parindent}{0mm}
+
+%----------------------------------------------------------------------------------------
+%	TABLE /ARRAY DEFINITIONS
+%---------------------------------------------------------------------------------------- 
+%for layouting tables
+\usepackage{multicol}			
+\usepackage{multirow}
+
+%extended aligning of tabular cells
+\usepackage{array}
+
+\newcolumntype{x}[1]{%
+>{\raggedleft\hspace{0pt}}p{#1}}%
+
+
+%----------------------------------------------------------------------------------------
+%	GRAPHICS DEFINITIONS
+%---------------------------------------------------------------------------------------- 
+\usepackage{graphicx}
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{tikz}				
+\usetikzlibrary{shapes, backgrounds,mindmap, trees}
+
+
+%----------------------------------------------------------------------------------------
+%	Color DEFINITIONS
+%---------------------------------------------------------------------------------------- 
+
+\usepackage{color}
+
+%accent color
+\definecolor{sectcol}{HTML}{58748F}
+
+%dark background color
+\definecolor{bgcol}{RGB}{110,110,110}
+
+%light background / accent color
+\definecolor{softcol}{RGB}{225,225,225}
+
+
+%============================================================================%
+%
+%
+%	DEFINITIONS
+%
+%
+%============================================================================%
+
+%----------------------------------------------------------------------------------------
+% 	HEADER
+%----------------------------------------------------------------------------------------
+
+% remove top header line
+\renewcommand{\headrulewidth}{0pt} 
+
+%remove botttom header line
+\renewcommand{\footrulewidth}{0pt}	  	
+
+%remove pagenum
+\renewcommand{\thepage}{}	
+
+%remove section num		
+\renewcommand{\thesection}{}			
+
+
+%----------------------------------------------------------------------------------------
+%	custom sections
+%----------------------------------------------------------------------------------------
+
+% create a coloured box with arrow and title as cv section headline
+% param 1: section title
+%
+\newcommand{\cvsection}[1]
+{
+	\begin{center}
+		\large\textcolor{sectcol}{\textbf{#1}}
+	\end{center}
+}
+
+%
+\newcommand{\metasection}[2]
+{
+\footnotesize{#2} \hspace*{\fill} \footnotesize{#1}\\[1pt]
+}
+
+%----------------------------------------------------------------------------------------
+%	 CV EVENT
+%----------------------------------------------------------------------------------------
+
+% creates a stretched box as cv entry headline followed by some paragraphs about 
+% the work you did
+% param 1:	event time i.e. 2014 or 2011-2014 etc.
+% param 2:	event name (what did you do?)
+% param 3:	institution (where did you work / study)
+% param 4:	list of paragraphs
+%
+\newcommand{\cvevent}[4]
+{
+
+\begin{tabular*}{1\textwidth}{p{13.6cm}  x{3.9cm}}
+	\textbf{#2} - \textcolor{bgcol}{#3} &   \vspace{2.5pt}\textcolor{sectcol}{#1}
+\end{tabular*}
+
+\vspace{-8pt}
+\textcolor{softcol}{\hrule}
+\vspace{6pt}
+\foreach \desc in {#4}{
+	*  \desc\\[3pt]
+}
+	
+\vspace{3pt}
+}
+
+% creates a stretched box as 
+\newcommand{\cveventmeta}[2]
+{
+	\mbox{\mystrut \hspace{87pt}\textit{#1}}\\
+	#2
+}
+
+%----------------------------------------------------------------------------------------
+% CUSTOM STRUT FOR EMPTY BOXES
+%----------------------------------------- -----------------------------------------------
+\newcommand{\mystrut}{\rule[-.3\baselineskip]{0pt}{\baselineskip}}
+
+\begin{document}
+
+\pagestyle{fancy}
+
+%---------------------------------------------------------------------------------------
+%	TITLE HEADLINE
+%----------------------------------------------------------------------------------------
+\vspace{-8pt}
+\begin{center}
+	\HUGE \textsc{Gabriel
+Perreault} \textcolor{sectcol}{\rule[-1mm]{1mm}{0.9cm}} \textsc{CV}\\[2pt]
+	\small Étudiant en science politique à l'Université Laval
+\end{center}
+
+\vspace{6pt}
+
+%---------------------------------------------------------------------------------------
+%	META SECTION
+%----------------------------------------------------------------------------------------
+\metasection{Québec, QC, Canada}{\textbf{} Étudiant à la maîtrise en
+science politique à l'Université Laval}
+\metasection{https://gabperro.github.io/}{\textbf{} Nationalisme,
+extrême droite, radicalisation, politique québécoise}
+\metasection{gabriel.perreault.4@ulaval.ca}{\textbf{Affilié à} Chaire
+sur la démocratie et les institutions parlementaires}
+
+\vspace{-2pt}
+\textcolor{softcol}{\hrule}
+\vspace{6pt}
+
+\normalsize
+
+\vspace{-6pt}
+\cvsection{Introduction}
+
+Après des études collégiales en médias, durant lesquelles j'ai notamment
+développé des compétences en communication et en informatique, j'ai
+entamé un baccalauréat en science politique, dont j'ai été diplômé avec
+une mention d'honneur et une moyenne de 3,78. Durant ce baccalauréat,
+j'ai également effectué un échange à l'Université de Mannheim, l'une des
+meilleures universités d'Allemagne et d'Europe en matière d'analyse
+quantitative en science politique. Le baccalauréat, qui m'a permis
+d'approfondir mes connaissances dans mes champs d'intérêt et en
+recherche, m'a donc mené à entamer une maîtrise en science politique à
+l'Université Laval, que j'effectue en tant qu'étudiant membre de la
+Chaire sur la démocratie et les institutions parlementaires.
+
+\cvsection{Éducation}
+
+\cvevent{2026 - aujourd'hui}{Maîtrise avec mémoire en science politique}{Université Laval}{{Projet de recherche : Analyse discursive et multimodale des communications numériques d'un groupe nationaliste d'extrême droite},{Affiliation : Chaire sur la démocratie et les institutions parlementaires, Université Laval}}
+\cvevent{2023-2026}{Baccalauréat en science politique}{Université Laval}{{Choix de cours : Méthodologie, communication et marketing politique, enjeux contemporains (environnement, émotions, relations internationales), violence politique, cours d'introduction en sociologie et en science des religions},{Langues : allemand élémentaire (A1.2), anglais avancé},{Profil international : Échange universitaire à l'Universität Mannheim (automne 2025)}}
+\cvevent{2021-2023}{DEC EN ARTS, LETTRES ET COMMUNICATION}{Cégep Limoilou}{{Profil : Créativité et médias}}
+
+\cvsection{Expériences universitaires}
+
+\cvevent{Automne 2025}{Échange universitaire}{Universität Mannheim}{{Séjour d'étude dans le cadre du profil international},{Cours suivis en anglais sur les conflits, les idéologies, l'identité politique et l'identité européenne},{Réalisation de travaux de session théoriques et méthodologiques.}}
+\cvevent{Hiver 2025}{Auxiliaire d'enseignement (correction)}{Université Laval}{{Cours : POL-1010 (Structuration de la recherche)},{Correction d'examen},{Établissement d'une grille de correction et évaluation},{Communication fréquente avec le professeur afin d'assurer l'efficacité et la rigueur de la correction}}
+\cvevent{Automne 2024}{Auxiliaire d'enseignement (tutorat)}{Université Laval}{{Cours : POL-1010 (Structuration de la recherche)},{Animation de séances de tutorat},{Création de diapositives, recherche d'exemples, travail de synthétisation et de vulgarisation},{Soutien flexible et personnalisé aux étudiants}}
+
+\newpage
+
+\cvsection{Mes projets}
+
+\cvevent{Automne 2025}{Term Paper}{Cours : The Origins of Conflict and the Paths to Peace}{{Travail de recherche théorique consistant à appliquer la bargaining range theory aux actions du Front de libération du Québec dans l'analyse de leur usage rationnel de l'action violente à des fins de négociation},{Conception d'un devis méthodologique mixte}}
+\cvevent{}{Le Visakha Bucha}{Cours : Introduction à l'étude des religions (SCR-1000)}{{Note : 94 \%},{Réalisation d'un rapport de recherche documentaire de 16 pages sur le festival Visakha Bucha en Thaïlande},{Analyse de plus de 30 sources scientifiques faisant la synthèse des dimensions historiques, doctrinales et rituelles d'un phénomène religieux contemporain}}
+\cvevent{Hiver 2025}{Projet de recherche qualitatif}{Cours : Méthodologie qualitative (POL-2001)}{{Conception et réalisation d'une étude qualitative sur le rôle des institutions religieuses dans l'intégration des étudiants internationaux et des personnes issues de l'immigration},{Réalisation d'observations participantes et de collectes de données ethnographiques lors de cérémonies religieuses},{Analyse qualitative des interactions, des pratiques religieuses et des services liés à l'intégration},{Rédaction d'un rapport de recherche collectif}}
+
+%--------------------------------------------------------------------------------------------------
+%	ARTIFICIAL FOOTER (fancy footer cannot exceed linewidth) 
+%--------------------------------------------------------------------------------------------------
+
+\null
+\vspace*{\fill}
+\hspace{-0.25\linewidth}\colorbox{white}{\makebox[1.5\linewidth][c]{\mystrut  \textnormal{\textcolor{sectcol}{mr.schochastics.net}  *  \textcolor{sectcol}{github.com/schochastics}}}}
+
+\end{document}

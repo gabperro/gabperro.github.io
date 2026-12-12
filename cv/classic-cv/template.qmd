@@ -20,6 +20,7 @@ cvmeta:
     right: gabriel.perreault.4@ulaval.ca
 execute:
   echo: false
+keep-tex: true
 ---
 
 ```{r}
@@ -75,7 +76,7 @@ tibble::tribble(
 ```
 
 \newpage
-# Travaux marquants 
+# Mes projets
 
 ```{r}
 #| label: selected-works

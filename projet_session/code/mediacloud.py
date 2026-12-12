@@ -1,12 +1,12 @@
 import mediacloud.api, datetime as dt
-mc = mediacloud.api.SearchApi("cb180bd005b1ec2531caa3595e9d092869131619")
+mc = mediacloud.api.SearchApi("VOTRE_CLE_API_MEDIACLOUD")
 print(mc.story_count('"Tumbler Ridge"', dt.date(2026, 2, 10), dt.date(2026, 3, 12),
                      collection_ids=[34411583]))
 
 ## Full script 
 import mediacloud.api, datetime as dt, csv, time
 
-mc = mediacloud.api.SearchApi("cb180bd005b1ec2531caa3595e9d092869131619")
+mc = mediacloud.api.SearchApi("VOTRE_CLE_API_MEDIACLOUD")
 CANADA = [34411583]
 
 POL = '("terror attack" OR "terrorist attack" OR "act of terror" OR "acte terroriste" OR "attentat terroriste" OR "attaque terroriste" OR "hate crime" OR "crime haineux" OR "hate-motivated" OR "motivated by hate" OR "motivé par la haine" OR "islamophobic attack" OR "attaque islamophobe" OR "ideologically motivated" OR "politically motivated" OR "white supremacist" OR "far-right extremist" OR incel)'
@@ -61,7 +61,7 @@ for lieu, debut, base in evenements:
 ## Récupération des perdus
 import mediacloud.api, datetime as dt, time, csv
 
-mc = mediacloud.api.SearchApi("cb180bd005b1ec2531caa3595e9d092869131619")
+mc = mediacloud.api.SearchApi("VOTRE_CLE_API_MEDIACLOUD")
 CANADA = [34411583]
 POL = '("terror attack" OR "terrorist attack" OR "act of terror" OR "acte terroriste" OR "attentat terroriste" OR "attaque terroriste" OR "hate crime" OR "crime haineux" OR "hate-motivated" OR "motivated by hate" OR "motivé par la haine" OR "islamophobic attack" OR "attaque islamophobe" OR "ideologically motivated" OR "politically motivated" OR "white supremacist" OR "far-right extremist" OR incel)'
 ID  = '(muslim OR muslims OR musulman OR musulmans OR musulmane OR musulmanes OR indigenous OR autochtone OR autochtones OR "first nation" OR "first nations" OR "premières nations" OR immigrant OR immigrants OR refugee OR refugees OR réfugié OR réfugiés)'
@@ -111,7 +111,7 @@ print(src[:5])
 ## Rerun sans CTVNews 
 import mediacloud.api, datetime as dt, time, csv
 
-mc = mediacloud.api.SearchApi("cb180bd005b1ec2531caa3595e9d092869131619")
+mc = mediacloud.api.SearchApi("VOTRE_CLE_API_MEDIACLOUD")
 CANADA = [34411583]
 POL = '("terror attack" OR "terrorist attack" OR "act of terror" OR "acte terroriste" OR "attentat terroriste" OR "attaque terroriste" OR "hate crime" OR "crime haineux" OR "hate-motivated" OR "motivated by hate" OR "motivé par la haine" OR "islamophobic attack" OR "attaque islamophobe" OR "ideologically motivated" OR "politically motivated" OR "white supremacist" OR "far-right extremist" OR incel)'
 ID  = '(muslim OR muslims OR musulman OR musulmans OR musulmane OR musulmanes OR indigenous OR autochtone OR autochtones OR "first nation" OR "first nations" OR "premières nations" OR immigrant OR immigrants OR refugee OR refugees OR réfugié OR réfugiés)'
