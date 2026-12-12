@@ -1,0 +1,52 @@
+lieu,requete,avec_ctv,ctv,sans_ctv,total_collection
+"Quebec City, Quebec",articles,1616,140,1476,56837
+"Quebec City, Quebec",art_pol,430,39,391,56837
+"Quebec City, Quebec",art_id,1295,110,1185,56837
+Calgary,articles,145,17,128,103547
+Calgary,art_pol,0,0,0,103547
+Calgary,art_id,14,1,13,103547
+"Toronto, Ontario",articles,978,131,847,104035
+"Toronto, Ontario",art_pol,163,10,153,104035
+"Toronto, Ontario",art_id,123,22,101,104035
+Fredericton,articles,785,106,679,96899
+Fredericton,art_pol,2,0,2,96899
+Fredericton,art_id,60,7,53,96899
+Penticton,articles,147,14,133,118156
+Penticton,art_pol,2,0,2,118156
+Penticton,art_id,4,2,2,118156
+"Multiple locations, Nova Scotia",articles,1578,192,1386,99838
+"Multiple locations, Nova Scotia",art_pol,9,4,5,99838
+"Multiple locations, Nova Scotia",art_id,69,7,62,99838
+Oshawa,articles,111,20,91,96414
+Oshawa,art_pol,0,0,0,96414
+Oshawa,art_id,0,0,0,96414
+"London, Ontario",articles,496,44,452,102817
+"London, Ontario",art_pol,265,30,235,102817
+"London, Ontario",art_id,491,42,449,102817
+"James Smith Cree Nation and Weldon, Saskatchewan",articles,2461,1750,711,96743
+"James Smith Cree Nation and Weldon, Saskatchewan",art_pol,94,88,6,96743
+"James Smith Cree Nation and Weldon, Saskatchewan",art_id,1777,1281,496,96743
+Mississauga/Milton,articles,1210,1082,128,97227
+Mississauga/Milton,art_pol,51,50,1,97227
+Mississauga/Milton,art_id,726,711,15,97227
+"Vaughan, Ontario",articles,1096,841,255,83050
+"Vaughan, Ontario",art_pol,90,88,2,83050
+"Vaughan, Ontario",art_id,600,555,45,83050
+Sault Ste. Marie,articles,863,844,19,52752
+Sault Ste. Marie,art_pol,268,268,0,52752
+Sault Ste. Marie,art_id,737,737,0,52752
+Winnipeg,articles,3411,3340,71,46716
+Winnipeg,art_pol,280,279,1,46716
+Winnipeg,art_id,1743,1721,22,46716
+"Ottawa, Ontario",articles,783,668,115,116410
+"Ottawa, Ontario",art_pol,7,7,0,116410
+"Ottawa, Ontario",art_id,516,498,18,116410
+Carry the Kettle Nakoda Nation,articles,80,0,80,130624
+Carry the Kettle Nakoda Nation,art_pol,0,0,0,130624
+Carry the Kettle Nakoda Nation,art_id,73,0,73,130624
+"Vancouver, British Columbia",articles,866,0,866,117634
+"Vancouver, British Columbia",art_pol,61,0,61,117634
+"Vancouver, British Columbia",art_id,161,0,161,117634
+"Tumbler Ridge, British Columbia",articles,2300,0,2300,136842
+"Tumbler Ridge, British Columbia",art_pol,9,0,9,136842
+"Tumbler Ridge, British Columbia",art_id,171,0,171,136842

@@ -1,0 +1,18 @@
+lieu,requete,compte,total_collection
+Calgary,art_id,14,103547
+Sault Ste. Marie,articles,863,52752
+Sault Ste. Marie,art_pol,268,52752
+Sault Ste. Marie,art_id,737,52752
+Winnipeg,articles,3411,46716
+Winnipeg,art_pol,280,46716
+Winnipeg,art_id,1743,46716
+"Ottawa, Ontario",articles,783,116410
+"Ottawa, Ontario",art_pol,7,116410
+"Ottawa, Ontario",art_id,516,116410
+Carry the Kettle Nakoda Nation,articles,80,130624
+Carry the Kettle Nakoda Nation,art_pol,0,130624
+Carry the Kettle Nakoda Nation,art_id,73,130624
+"Vancouver, British Columbia",articles,866,117634
+"Vancouver, British Columbia",art_pol,61,117634
+"Vancouver, British Columbia",art_id,161,117634
+"Tumbler Ridge, British Columbia",articles,2300,136842

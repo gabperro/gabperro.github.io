@@ -25,6 +25,11 @@ format:
     number-sections: true
     code-fold: true
     embed-resources: true
+    include-in-header:
+      text: |
+        <script>
+        window.MathJax = { chtml: { displayAlign: "left", displayIndent: "2em" } };
+        </script>
 reference-section-title: Références
 bibliography: references_attaques.bib
 lang: fr
@@ -34,35 +39,25 @@ lang: fr
 Le 23 juin 1985, une bombe détonne à bord du vol Air India 182 au départ de Toronto vers New Delhi. Tous les 329 passagers, dont 280 sont des citoyens Canadiens, y perdent la vie [@failler09]. Il faudra attendre une vingtaine d'année pour voir les premières commémorations, et encore aujourd'hui, cet attentat, de loin le plus violent dans l'histoire du pays, ne semble pas avoir marqué les esprits [@failler09; @korzinski25]. Dans le même ordre d'idée, l'attention accordée par les médias à la tuerie au couteau qui avait fait 11 morts et 17 blessés à James Smith Cree Nation en Saskatchewan lors du mois de septembre 2022 avait rapidement laissé place à la mort de la Reine d'Angleterre [@robinson22, @rcmp24]. À l'inverse, d'autres tueries, particulièrement celles auxquelles ont été associées des motifs politiques ou haineux, comme la tuerie de la Mosquée de Québec ou encore l'attaque au camion-bélier de Toronto en 2018 ont marqués pendant plusieurs semaines les débats et l'actualité. Il semblerait donc que le nombre de mort n'explique pas l'attention reçue par ces tragédies. Dans le présent travail, je me pose donc la question : Est-ce que la motivation politique explique l'attention médiatique reçue par une tuerie de masse? 
 
 # Théorie {#sec-theory}
-Considérons d'abord la théorie des crimes signaux (*signal crimes theory*) de Martin Innes [-@innesSignalCrimesSocial2014]. Ancrée dans une logique de l'action communicative, cette théorie stipule que les individus interprétent certains évènements comme des signaux d'avertissement à propos du niveau de risque auquel ils sont exposés [@innes04]
+Considérons d'abord la théorie des crimes signaux (*signal crimes theory*) de Martin Innes [-@innesSignalCrimesSocial2014]. Ancrée dans une logique de l'action communicative, cette théorie stipule que les individus interprétent certains évènements comme des signaux d'avertissement à propos du niveau de risque auquel ils sont exposés [@innes04;@innesSignalCrimesSocial2014]. Cette théorie de la criminalité n'est pas sans rappeler un des rares éléments sur lesquels la littérature sur le terrorisme tent à faire consensus : le fait d'avoir un impact sur des victimes au-delà de la violence immédiate [@ruby]. Dans ce contexte. La même idée s'applique à la violence politique plus générale : le fait de s'adresser à une audience plus large [@lafree_etal18]. Cela est cohérent avec l'attention disproportionnée que reçoivent les actes de violence politique dans les médias [@silva_capellan19]. Cette idée concorde également avec la théorie de la proximité, selon laquelle la peur du crime est liée à une proximité perçue avec ce dernier, autant au niveau spatial [@zhao_etal15] que psychologique [@mellberg_etal25]. En d'autres mots, un crime qui est perçu comme étant plus proche de soi, autant au plan du mode de vie que de l'espace, est plus susceptible de susciter la peur. Cela ne contredit pas non plus l'idée selon laquelle le nombre de mort est toujours un des principaux facteurs de l'attention médiatique [@fox_etal21]é 
 
-Le point de départ de ma théorie est l'idée des crimes signaux. Un crime signal est un crime qui a pour effet de changer la perception de la sécurité des individus [@innesSignalCrimesSocial2014]. 
+Plusieurs théories nous permettent également de considérer les médias comme un joueur d'importance dans la mise en avant plan de certaines tragédie au dépens d'autres. D'abord, la bien etayée de l'agenda-setting stipule que les médias ont un rôle important dans la mise en avant de certains enjeux dans les débats qui structurent la sphère publique [@luo_etal19]. Pour d'autres ateurs, tels que Schildkraut et al., [=@schildkraut_etal18], les médias traitent le crime comme une commodité en ce qu'ils constituent des histoires faciles et peu coûteuses à produire. Dans une perspective plus radicale, certains estiment que les médias ont tendance à nourrir la polarisation affective et l'animosité notamment en exagérant des évènements [@wilson_etal20]. Bref, tout porte à croire que la saillance médiatique d'une tuerie est un phénomène complexe, et qu'elle ne se résume pas simplement à la gravité d'une tragédie. 
 
+J'estime que les théories précédemment mentionnées permettent de mobiliser la théorie de l'identité sociale, et plus particulièrement la perception d'une menace dans le groupe exogène (*outgroup*). En effet, la théorie de l'identité sociale stipule que les individus ont un besoin de catégoriser leur environnement, y compris soi-même, dans de grandes catégories. De cette catégorisation naît une dichotomie entre le groupe dont l'individu fait partie : le groupe endogène (*ingroup*) et le groupe auquel l'individu se compare, de manière à se voir de façon favorable [@tajfel_turner04]. De cette théorie de la psychologie cognitive ont découlé de nombreuses autres théories, dont celle de la menace du groupe exogène (*outgroup threat*). Cette dynamique de menace fut démontrée dans la présentation de la menace criminelle dans les minorités ethniques par les médias [@jacobs17]. Je propose également l'argument que la violence politique ait également un effet sur la saillance d'un enjeu. Il est prouvé qu'une attaque provuée comme terroriste est disproportionément plus susceptible de recevoir de l'attention médiatique que d'autres types de violence [@silva_capellan19]. 
 
-La littérature sur l'attention accordée par les médias aux violences s'entend généralement pour affirmer que celle-ci reçoit une attention disproportionnée dans les médias [@schildkraut_etal18 ; @silva_capellan19]. La littérature, qui porte généralement sur les États-Unis, identifie les facteurs suivants, qui expliquent l'attention médiatique par rapport aux meurtres de masse (@tbl-facteurs) :
+Afin de répondre à la question de recherche, je pose donc les hypothèses suivantes :
 
-| Facteur | Effet attendu sur l'attention | Sources |
-|---------|-------------------------------|---------|
-| Nombre de victimes | Un haut taux de décès prédit une plus grande attention médiatique | @schildkraut_etal18; @silva_capellan19; @fox_etal21|
-| Lieu de l'attaque | Les bâtiments gouvernementaux, les écoles et les lieux de cultes reçoivent plus d'attention | @silva_capellan19 |
-| Caractéristiques des victimes | Lorsque les victimes sont des femmes, des enfants, de la majorité blanche, le crime reçoit plus d'attention | @fox_etal21 ; @watson22 |
+::: {style="text-align: center; max-width: 85%; margin: 1.5em auto; font-style: italic;"}
+**H~1~** : Le nombre de morts est le facteur le plus corrélé à l'attention médiatique.
 
-: Facteurs expliquant l'attention médiatique accordée aux tueries de masse {#tbl-facteurs}
+**H~2~** : Les tueries de masse politiquement motivées attirent plus d'attention médiatique que celles auxquelles les médias n'accordent pas de motivation politique.
+
+**H~3~** : Plus les médias mentionnent l'identité des groupes endogène ou exogène, plus les tueries de masse attirent l'attention médiatique.
+:::
 
 # Methods {#sec-methods}
 
-Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Etiam lobortis facilisis sem. Nullam nec mi et neque pharetra sollicitudin. Praesent imperdiet mi nec ante. Donec ullamcorper, felis non sodales commodo, lectus velit ultrices augue, a dignissim nibh lectus placerat pede. Vivamus nunc nunc, mo- lestie ut, ultricies vel, semper in, velit. Ut porttitor. Praesent in sapien. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Duis fringilla tristique neque. Sed interdum libero ut metus. Pellentesque placerat. Nam rutrum augue a leo. Morbi sed elit sit amet ante lobortis sollicitudin. Praesent blandit blandit mauris. Praesent lectus tellus, aliquet aliquam, luctus a, egestas a, turpis. Mauris lacinia lorem sit amet ipsum. Nunc quis urna dictum turpis accumsan semper.
-
-Maecenas sed ultricies felis. Sed imperdiet dictum arcu a egestas.
-
--   Donec dolor arcu, rutrum id molestie in, viverra sed diam
--   Curabitur feugiat
--   Turpis sed auctor facilisis
--   Arcu eros accumsan lorem, at posuere mi diam sit amet tortor
--   Fusce fermentum, mi sit amet euismod rutrum
--   Sem lorem molestie diam, iaculis aliquet sapien tortor non nisi
--   Pellentesque bibendum pretium aliquet
-
+La première étape de l'analyse consiste à créer un corpus préliminaire de tueries de masse au Canada. Les évènements ont été recensés depuis deux pages Wikipedia couvrant les fusillades et les massacres au Canada [@List26a; @List26b]. D'abord, les évènements contenant moins que 4 morts, sans compter l'auteur, ont été retirés de l'analyse. Cela est cohérent avec la définition communément utilisée de tuerie de masse par la littérature et les agences d'investigation [@watson22]. Certaines caractéristiques, comme le type d'arme, ont été retirés des listes afin d'assurer une homogénéité dans le corpus. Après le filtrage, 16 évènements figurent dans le corpus. 
 ```{r}
 #| label: tbl-evenements
 #| tbl-cap: "Tueries de masse au Canada (2017-2026)"
@@ -80,6 +75,19 @@ read_csv("data/evenements.csv", show_col_types = FALSE) |>
   kable()
 ```
 
+
+
+Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Etiam lobortis facilisis sem. Nullam nec mi et neque pharetra sollicitudin. Praesent imperdiet mi nec ante. Donec ullamcorper, felis non sodales commodo, lectus velit ultrices augue, a dignissim nibh lectus placerat pede. Vivamus nunc nunc, mo- lestie ut, ultricies vel, semper in, velit. Ut porttitor. Praesent in sapien. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Duis fringilla tristique neque. Sed interdum libero ut metus. Pellentesque placerat. Nam rutrum augue a leo. Morbi sed elit sit amet ante lobortis sollicitudin. Praesent blandit blandit mauris. Praesent lectus tellus, aliquet aliquam, luctus a, egestas a, turpis. Mauris lacinia lorem sit amet ipsum. Nunc quis urna dictum turpis accumsan semper.
+
+Maecenas sed ultricies felis. Sed imperdiet dictum arcu a egestas.
+
+-   Donec dolor arcu, rutrum id molestie in, viverra sed diam
+-   Curabitur feugiat
+-   Turpis sed auctor facilisis
+-   Arcu eros accumsan lorem, at posuere mi diam sit amet tortor
+-   Fusce fermentum, mi sit amet euismod rutrum
+-   Sem lorem molestie diam, iaculis aliquet sapien tortor non nisi
+-   Pellentesque bibendum pretium aliquet
 
 Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Etiam lobortis facilisis sem. Nullam nec mi et neque pharetra sollicitudin. Praesent imperdiet mi nec ante. Donec ullamcorper, felis non sodales com- modo, lectus velit ultrices augue, a dignissim nibh lectus placerat pede. Vivamus nunc nunc, molestie ut, ultricies vel, semper in, velit. Ut porttitor. Praesent in sapien. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Duis fringilla tristique neque. Sed interdum libero ut metus. Pellentesque placerat. Nam rutrum augue a leo. Morbi sed elit sit amet ante lobortis sollicitudin. Praesent blandit blandit mauris. Praesent lectus tellus, aliquet aliquam, luctus a, egestas a, turpis. Mauris lacinia lorem sit amet ipsum. Nunc quis urna dictum turpis accumsan semper.
 
